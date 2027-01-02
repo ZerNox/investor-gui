@@ -1,1 +1,1 @@
-{"report_date":"2027-01-01","buys":[{"ticker":"HACK.ST","name":"Hacksaw AB (publ)","buy_low":58.34,"buy_high":59.56,"stop_low":56.66,"stop_high":57.12,"valid_until":"2027-01-05","price_at_recommendation":58.95,"atr_pct":0.0259,"action":"BUY"}]}
+{"report_date":"2027-01-02","buys":[{"ticker":"HACK.ST","name":"Hacksaw AB (publ)","buy_low":58.34,"buy_high":59.56,"stop_low":56.66,"stop_high":57.12,"valid_until":"2027-01-05","price_at_recommendation":58.95,"atr_pct":0.0259,"action":"BUY","ex_dividend_note":null}]}
